@@ -31,11 +31,11 @@ This repository documents my weekly Python exercises as part of the **two-year B
    source .venv/bin/activate  # Windows: .venv\Scripts\activate
    ```
 3. Install any required packages (none at the moment)
-4. Run an exercise file with `python oppgavene/oppgaver_uke34.py`
+4. Run an exercise file with `python oppgaver/oppgaver_uke34.py`
 
 ## Folder Structure
 - `oppgaver_uke34.py` – exercises for week 34
-- `oppgavene/` – supplementary materials
+- `oppgaver/` – supplementary materials
 
 ## Contributing
 Participants are welcome to extend the exercises or submit improvements:
